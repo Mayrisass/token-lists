@@ -62,5 +62,18 @@
     "tslib": "^2.0.0",
     "typescript": "^4.3.5"
   },
-  "packageManager": "yarn@4.10.3+sha512.c38cafb5c7bb273f3926d04e55e1d8c9dfa7d9c3ea1f36a4868fa028b9e5f72298f0b7f401ad5eb921749eb012eb1c3bb74bf7503df3ee43fd600d14a018266f"
+  "packageManager": "yarn@4.10.3+sha512.c38cafb5c7bb273f3926d04e55e1d8c9dfa7d9c3ea1f36a4868fa028b9e5f72298f0b7f401ad5eb921749eb012eb1c3bb74bf7503df3ee43fd600d14a018266f",
+  "resolutions": {
+    "@babel/traverse@npm:^7.1.0": "https://patch.socket.dev/patch/npm/@babel/traverse/7.15.4/e2b472dd-8798-4b7e-826b-abdb2c46ca52/fad217ed-cfb3-47a1-8a70-eca702edd13e/traverse-7.15.4.tgz",
+    "@babel/traverse@npm:^7.11.5": "https://patch.socket.dev/patch/npm/@babel/traverse/7.15.4/e2b472dd-8798-4b7e-826b-abdb2c46ca52/fad217ed-cfb3-47a1-8a70-eca702edd13e/traverse-7.15.4.tgz",
+    "@babel/traverse@npm:^7.13.0": "https://patch.socket.dev/patch/npm/@babel/traverse/7.15.4/e2b472dd-8798-4b7e-826b-abdb2c46ca52/fad217ed-cfb3-47a1-8a70-eca702edd13e/traverse-7.15.4.tgz",
+    "@babel/traverse@npm:^7.15.4": "https://patch.socket.dev/patch/npm/@babel/traverse/7.15.4/e2b472dd-8798-4b7e-826b-abdb2c46ca52/fad217ed-cfb3-47a1-8a70-eca702edd13e/traverse-7.15.4.tgz",
+    "@babel/traverse@npm:^7.7.0": "https://patch.socket.dev/patch/npm/@babel/traverse/7.15.4/e2b472dd-8798-4b7e-826b-abdb2c46ca52/fad217ed-cfb3-47a1-8a70-eca702edd13e/traverse-7.15.4.tgz",
+    "form-data@npm:~2.3.2": "https://patch.socket.dev/patch/npm/form-data/2.3.3/60266e3e-52db-44df-a3ff-4461328fe783/c477892f-4abd-4089-b79b-088dca0aa185/form-data-2.3.3.tgz",
+    "json-schema@npm:0.2.3": "https://patch.socket.dev/patch/npm/json-schema/0.2.3/d8f26f67-233f-4454-a273-127aa32aec2f/5e33b76b-4ce5-46a3-83ea-30f9c87a659b/json-schema-0.2.3.tgz",
+    "minimist@npm:^1.1.1": "https://patch.socket.dev/patch/npm/minimist/1.2.5/66f228a4-3b17-41a6-afbf-66518cae8640/a8b05a61-1e2f-4c5f-a65b-93e71deba1ae/minimist-1.2.5.tgz",
+    "minimist@npm:^1.2.0": "https://patch.socket.dev/patch/npm/minimist/1.2.5/66f228a4-3b17-41a6-afbf-66518cae8640/a8b05a61-1e2f-4c5f-a65b-93e71deba1ae/minimist-1.2.5.tgz",
+    "minimist@npm:^1.2.5": "https://patch.socket.dev/patch/npm/minimist/1.2.5/66f228a4-3b17-41a6-afbf-66518cae8640/a8b05a61-1e2f-4c5f-a65b-93e71deba1ae/minimist-1.2.5.tgz",
+    "tar@npm:^7.4.3": "https://patch.socket.dev/patch/npm/tar/7.5.1/c3c79041-bc34-4cc6-97c5-1dfbeb596ee9/7564a3a1-d2af-4392-b31b-4cbe479895ac/tar-7.5.1.tgz"
+  }
 }
